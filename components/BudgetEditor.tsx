@@ -117,7 +117,7 @@ export default function BudgetEditor() {
     return () => {
       clearInterval(id);
       window.removeEventListener("online", onOnline);
-      window.removeEventListener("beforeunload", onBeforeunload);
+      window.removeEventListener("beforeunload", onBeforeUnload);
     };
   }, [trySyncOnce]);
 
