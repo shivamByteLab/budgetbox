@@ -114,24 +114,30 @@ All budget changes saved instantly in IndexedDB / localStorage.
 ```
 app/
  ├── api/
+      ├── auth/ (GET+POST)
+      ├── user
+        └── init/ (GET+POST)
  │    └── budget/ (GET + POST)
- ├── dashboard/
- │    ├── page.tsx
- │    ├── components/
- │    │      ├── BudgetEditor
- │    │      ├── Charts
- │    │      ├── SummaryPanel
- │    │      └── OfflineIndicator
+ ├── components/
+ │    ├── BudgetEditor
+ │    ├── Charts
+ │    ├── SummaryPanel
+      ├── Header
+      ├── HeaderAuth
+ │    └── OfflineIndicator
  ├── layout.tsx
  ├── page.tsx (login page)
 middleware.ts
 prisma/
  ├── schema.prisma
+ ├── seed.ts
 store/
  ├── useBudgetStore.ts
 libs/
  ├── prisma.ts
  ├── authOptions.ts
+ ├── auth.ts
+ ├── localForage.ts
 ```
 
 ---
